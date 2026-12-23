@@ -1,0 +1,10 @@
+{
+  "name": "tcc-api",
+  "main": "index.mjs",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "vars": { "READINESS_ONLY": "false" },
+  "vpc_services": [{ "binding": "API", "service_id": "01a2a07c-df9a-7c40-a2da-4db338430b7c" }]
+}
+
